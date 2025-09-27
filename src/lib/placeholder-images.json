@@ -1,3 +1,76 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "img1",
+      "description": "A smiling young man",
+      "imageUrl": "https://images.unsplash.com/photo-1568602471122-7832951cc4c5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxtYW4lMjBwb3J0cmFpdHxlbnwwfHx8fDE3NTg5NTE1NDl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "man portrait"
+    },
+    {
+      "id": "img2",
+      "description": "A woman studying",
+      "imageUrl": "https://images.unsplash.com/photo-1499914485622-a88fac536970?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHx3b21hbiUyMHN0dWR5aW5nfGVufDB8fHx8MTc1ODk2Njg0OXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "woman studying"
+    },
+    {
+      "id": "img3",
+      "description": "A person coding on a laptop",
+      "imageUrl": "https://images.unsplash.com/photo-1577375729152-4c8b5fcda381?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxwZXJzb24lMjBjb2Rpbmd8ZW58MHx8fHwxNzU4OTE3MzYwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "person coding"
+    },
+    {
+      "id": "img4",
+      "description": "A student reading a book",
+      "imageUrl": "https://images.unsplash.com/photo-1491841550275-ad7854e35ca6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxzdHVkZW50JTIwcmVhZGluZ3xlbnwwfHx8fDE3NTg4OTYyODN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "student reading"
+    },
+    {
+      "id": "img5",
+      "description": "A young woman with headphones",
+      "imageUrl": "https://images.unsplash.com/photo-1684636098144-2cb2e1a8a3ab?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHx3b21hbiUyMGhlYWRwaG9uZXN8ZW58MHx8fHwxNzU4OTIwODIyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "woman headphones"
+    },
+    {
+      "id": "img6",
+      "description": "A man in a library",
+      "imageUrl": "https://images.unsplash.com/photo-1716654716572-7b13ad56ba63?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxtYW4lMjBsaWJyYXJ5fGVufDB8fHx8MTc1ODkzMDUzMXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "man library"
+    },
+    {
+      "id": "img7",
+      "description": "A person drinking coffee",
+      "imageUrl": "https://images.unsplash.com/photo-1630179080386-c62ca9531a18?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxwZXJzb24lMjBjb2ZmZWV8ZW58MHx8fHwxNzU4OTA3NDk5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "person coffee"
+    },
+    {
+      "id": "img8",
+      "description": "A cheerful woman outdoors",
+      "imageUrl": "https://images.unsplash.com/photo-1664813495434-34ac9ab3b5b9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHx3b21hbiUyMG91dGRvb3JzfGVufDB8fHx8MTc1ODk0ODkyNXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "woman outdoors"
+    },
+    {
+      "id": "img9",
+      "description": "A student with a backpack",
+      "imageUrl": "https://images.unsplash.com/photo-1547817651-7fb0cc360536?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxzdHVkZW50JTIwYmFja3BhY2t8ZW58MHx8fHwxNzU4OTA1NTU4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "student backpack"
+    },
+    {
+      "id": "img10",
+      "description": "A man looking at his phone",
+      "imageUrl": "https://images.unsplash.com/photo-1572016047668-5b5e909e1605?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxtYW4lMjBwaG9uZXxlbnwwfHx8fDE3NTg5MDE0MjB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "man phone"
+    },
+    {
+      "id": "img11",
+      "description": "A thoughtful woman",
+      "imageUrl": "https://images.unsplash.com/photo-1696960181433-68ca79ac8149?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHx3b21hbiUyMHRoaW5raW5nfGVufDB8fHx8MTc1ODkzNTU1NHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "woman thinking"
+    },
+    {
+      "id": "img12",
+      "description": "A man smiling at camera",
+      "imageUrl": "https://images.unsplash.com/photo-1522556189639-b150ed9c4330?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxtYW4lMjBzbWlsaW5nfGVufDB8fHx8MTc1ODkzODY4Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "man smiling"
+    }
+  ]
 }
